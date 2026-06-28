@@ -1,0 +1,46 @@
+.section {
+  padding: 96px 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.kicker {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: var(--color-accent);
+  margin-bottom: 20px;
+}
+
+.lines {
+  font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+  line-height: 1.6;
+}
+
+.body {
+  font-size: 1rem;
+  line-height: 2;
+  color: var(--color-text-secondary);
+  max-width: 42ch;
+}
+
+.caption {
+  margin-top: 24px;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--color-text-secondary);
+  border-left: 2px solid var(--color-accent);
+  padding-left: 12px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}

@@ -1,0 +1,62 @@
+.footer {
+  background: var(--color-inverse-bg);
+  color: var(--color-inverse-text);
+  padding: 80px 0 32px;
+  margin-top: 120px;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 56px;
+  border-bottom: 1px solid rgba(246, 243, 236, 0.18);
+}
+
+.brand {
+  font-family: var(--font-mincho);
+  font-size: 1.6rem;
+}
+
+.tagline {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: rgba(246, 243, 236, 0.7);
+  max-width: 28ch;
+  line-height: 1.9;
+}
+
+.heading {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: rgba(246, 243, 236, 0.55);
+  margin-bottom: 18px;
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 0.85rem;
+}
+
+.linkList a:hover {
+  text-decoration: underline;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 28px;
+  font-size: 0.72rem;
+  color: rgba(246, 243, 236, 0.5);
+}
+
+@media (max-width: 768px) {
+  .top {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

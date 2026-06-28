@@ -1,0 +1,6 @@
+currentUrl,newUrl,currentTitle,newTitle,currentDescription,newDescription,primaryKeyword,searchIntent,action,redirectRequired,notes
+https://any-ware.jp/,https://any-ware.jp/,"株式会社Anyware | 大阪・京都エリアで飲食のコンサル｜事例多数・集客など料金相談受付中","株式会社AnyWare｜採用・集客・SNS・Web・ブランディングと飲食事業を横断する統合型マーケティング会社","大阪・京都の飲食コンサル訴求に偏っていた","採用・集客・SNS・Web・広告・ブランディング・飲食店経営の相談に対応する統合型マーケティング・プロデュース会社。自社でも飲食店を運営",株式会社AnyWare 統合マーケティング,ナビゲーショナル,URL維持・内容刷新,不要,"トップは全社ブランド訴求に転換。地域訴求は飲食専用LPへ移管"
+(未特定:会社概要),https://any-ware.jp/about/,未取得,"AnyWareについて｜Mission・Vision・Value、代表メッセージ、会社概要","未取得","世の中をアップデートする。AnyWareの思想・進め方・会社概要",AnyWare 会社概要,ナビゲーショナル,新設/統合,要確認,"既存URLが別パスの場合301設定"
+(未特定:飲食店コンサルティング),https://any-ware.jp/restaurant-consulting/,未取得,"飲食店コンサルティング｜大阪・京都・奈良の新規開業・集客改善支援","未取得","飲食店の新規開業・集客改善・SNS活用を、自社店舗運営の知見も交えて支援",飲食店コンサルティング 大阪 京都,トランザクショナル,URL維持(SEO資産),不要,"既存の検索流入を失わないため、現行URLをそのまま維持する方針(ブリーフ要件)"
+(未特定:支援実績一覧),https://any-ware.jp/works/,未取得,"支援実績｜ホテル・飲食・製造業などの支援事例","未取得","採用・集客・SNS・Web・ブランディング支援の実績を、課題から成果まで掲載",AnyWare 支援実績,商業的調査,新設/統合,要確認,"カテゴリ別フィルタを新設"
+(未特定:採用情報),https://any-ware.jp/recruit/,未取得,"採用情報｜AnyWareで働く","未取得","複数の業種・プロジェクトに関わりながら、企画から実行まで携われる仕事",AnyWare 採用,ナビゲーショナル,新設/統合,要確認,"募集要項は最新情報に要更新"
